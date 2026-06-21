@@ -1,0 +1,6 @@
+https://google.com,200,871.63,UP,2026-06-21 15:38:24,
+https://github.com,200,465.9,UP,2026-06-21 15:38:25,
+https://httpbin.org/status/200,503,914.82,DOWN,2026-06-21 15:38:25,
+https://httpstat.us/404,,,DOWN,2026-06-21 15:38:26,Connection Error
+https://httpstat.us/500,,3000.0,DOWN,2026-06-21 15:38:28,Timeout (3.0s)
+https://httpbin.org/delay/10,503,888.45,DOWN,2026-06-21 15:38:31,

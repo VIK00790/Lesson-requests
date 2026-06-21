@@ -1,0 +1,7 @@
+# Тестовые сайты
+google.com
+https://github.com
+httpbin.org/status/200
+https://httpstat.us/404
+https://httpstat.us/500
+httpbin.org/delay/10
