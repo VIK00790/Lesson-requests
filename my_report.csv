@@ -1,0 +1,7 @@
+URL,StatusCode,ResponseTimeMs,Status,Timestamp,Error
+https://google.com,200,901.8,UP,2026-07-08 18:38:57,
+https://github.com,200,498.33,UP,2026-07-08 18:38:58,
+https://httpbin.org/status/200,,5000,DOWN,2026-07-08 18:38:58,Timeout (5s)
+https://httpstat.us/404,,,DOWN,2026-07-08 18:39:04,Connection Error
+https://httpstat.us/500,,,DOWN,2026-07-08 18:39:05,Connection Error
+https://httpbin.org/delay/10,503,898.24,DOWN,2026-07-08 18:39:06,
